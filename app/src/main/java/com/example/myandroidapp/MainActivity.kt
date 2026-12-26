@@ -1,4 +1,4 @@
-package com.example.bobojir
+package com.example.myandroidapp
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
